@@ -5,9 +5,9 @@ $fa-font-path: '~@fortawesome/fontawesome-free/webfonts';
 @import "~bioengine.brc.frontend/src/scss/index";
 
 body {
-    background: #111 url(https://brc.sitkocdn.ru/storage/gothic_remake.jpg) no-repeat fixed;
+    background: #111 url(https://brc.sitkocdn.ru/storage/dark_heresy.webp) no-repeat fixed;
     background-size: cover;
-    background-position: bottom;
+    background-position: center top;
 
     header {
         nav {
